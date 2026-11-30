@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "requirements-baseline",
+  "specId": "general-application-development-spec",
+  "graphRevision": 5,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:c37ed3059297ca2a8dcea09e102a0b2610dff755eb20f20229b5435ecb26a735",
+  "createdAt": "2026-11-30T03:27:17.037Z",
+  "timing": {
+    "startedAt": "2026-11-30T03:26:55.614Z",
+    "completedAt": "2026-11-30T03:27:17.037Z",
+    "durationMs": 21423
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000096/requirements.md",
+      "bytes": 2198,
+      "sha256": "sha256:580c6c354e7fe1e3b1ba92ad40343e4cc29694356d2277e97a4ec9868bb0c764",
+      "title": "404 静态网页 — 需求"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements-artifact-written",
+      "status": "passed"
+    },
+    {
+      "checkId": "core-goal-acceptance-coverage",
+      "status": "passed"
+    },
+    {
+      "checkId": "stated-vs-recommended-separation",
+      "status": "passed"
+    }
+  ]
+}
