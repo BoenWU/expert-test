@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "requirements-baseline",
+  "specId": "general-application-development-spec",
+  "graphRevision": 5,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:2f42014ab1e1cc513fed5d5548a022c2dcf2ad019cb02316f1f3fdf7a6a8de6e",
+  "createdAt": "2026-11-30T06:54:32.706Z",
+  "timing": {
+    "startedAt": "2026-11-30T06:54:13.255Z",
+    "completedAt": "2026-11-30T06:54:32.706Z",
+    "durationMs": 19451
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000099/requirements.md",
+      "bytes": 2440,
+      "sha256": "sha256:608aba89b12c4d50776c3af4d2f524b8ed105ce0ad04a3012a3ad7fc5d4580c7",
+      "title": "爱心静态网页 需求"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements-artifact-written",
+      "status": "passed"
+    },
+    {
+      "checkId": "acceptance-coverage",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirement-source-distinction",
+      "status": "passed"
+    }
+  ]
+}
