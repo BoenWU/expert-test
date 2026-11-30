@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "requirements-baseline",
+  "specId": "general-application-development-spec",
+  "graphRevision": 5,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:c8cd6ddbdcc9818d3347b43c43bbc191a51b0a29497e8acbdda3e29f9cefb326",
+  "createdAt": "2026-11-30T06:45:47.806Z",
+  "timing": {
+    "startedAt": "2026-11-30T06:45:21.522Z",
+    "completedAt": "2026-11-30T06:45:47.806Z",
+    "durationMs": 26284
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000098/requirements.md",
+      "bytes": 2390,
+      "sha256": "sha256:3f79303876178e870e3a6dbf71e2182fc5ab426e21b1bb8159f06dfb078eeab6",
+      "title": "需求：403 静态网页"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "artifact-present",
+      "status": "passed"
+    },
+    {
+      "checkId": "acceptance-coverage",
+      "status": "passed"
+    },
+    {
+      "checkId": "scope-fidelity",
+      "status": "passed"
+    }
+  ]
+}
