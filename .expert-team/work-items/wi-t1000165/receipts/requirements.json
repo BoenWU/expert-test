@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "requirements-baseline",
+  "specId": "general-application-development-spec",
+  "graphRevision": 5,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:43a5b579d954f06c5b674b61b95b0119728bd02ca47c552934297df77fef1a97",
+  "createdAt": "2026-12-02T05:45:29.216Z",
+  "timing": {
+    "startedAt": "2026-12-02T05:44:57.284Z",
+    "completedAt": "2026-12-02T05:45:29.215Z",
+    "durationMs": 31931
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000165/requirements.md",
+      "bytes": 4376,
+      "sha256": "sha256:eca4676c99942c0f75a864fce9a7067ac2fc5f4d820ae89f6bd0171444886030",
+      "title": "需求：404 静态网页"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "artifact-exists",
+      "status": "passed",
+      "detail": "docs/wi-t1000165/requirements.md 已生成，43 行 Markdown"
+    },
+    {
+      "checkId": "ac-structure-complete",
+      "status": "passed",
+      "detail": "共 4 条 AC（AC-01 至 AC-04），全部包含 验收条件/入口类型/验证动作/预期结果/证据类型 五个必填字段，字段行合计 20 行"
+    },
+    {
+      "checkId": "source-classification",
+      "status": "passed",
+      "detail": "文档区分用户明确提出（404 静态页面、无需服务端）、推荐基线（返回首页入口、离线可用、移动端可读）与未规定项（视觉风格、品牌、搜索、多语言、文件命名）"
+    },
+    {
+      "checkId": "core-goal-covered",
+      "status": "passed",
+      "detail": "用户核心目标（静态页面可直接打开呈现 404 内容）由 AC-01 覆盖，错误状态传达与返回入口由 AC-02 覆盖"
+    }
+  ]
+}
