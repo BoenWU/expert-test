@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:980f49772c26e1b1d6806817fa41e5ea119cc765ebd074aebe54ae8ed1c1f7a6",
+  "createdAt": "2026-12-23T09:26:32.006Z",
+  "timing": {
+    "startedAt": "2026-12-23T09:17:04.258Z",
+    "completedAt": "2026-12-23T09:26:32.005Z",
+    "durationMs": 567747
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000336/prototype/index.html",
+      "bytes": 763,
+      "sha256": "sha256:b90ab898983fad1c6681ed96d6dc1eeef8c8424aeae8d8668a00549aedb8b7af",
+      "title": "苍穹 KDesign 单据原型"
+    },
+    {
+      "path": "docs/wi-t1000336/请假审批单-PRD.md",
+      "bytes": 26052,
+      "sha256": "sha256:0f1d4783455b730661cfa465e9f2c131fcd96a14d350f563c7b6449670a6e3fc",
+      "title": "请假审批单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:artifact-validation",
+      "status": "passed",
+      "detail": "validate-requirements.mjs 完整校验通过（valid=true，无 failures），并识别 prototype xinghan-workspace route A。"
+    },
+    {
+      "checkId": "requirements:business-review",
+      "status": "passed",
+      "detail": "需求评审智能体结论为修订后通过；6 项发现已逐条修订并记入问题记录与评审记录，结构校验复检通过。"
+    },
+    {
+      "checkId": "prototype:static-check",
+      "status": "passed",
+      "detail": "check-cosmic.mjs 静态校验通过（xinghan-workspace / route A / version 1.4.0），check 已包含在 cosmic-deliver build 中。"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "C:\\Users\\kingdee\\lingeebuild-beta\\workspaces\\e07cc42fca334b67e68cf72afb3ed856\\测试空间001\\.lingee-multi-repo\\tasks\\wi-t1000336\\repos\\repo_cef7b0b534c877db\\docs\\wi-t1000336\\请假审批单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:0f1d4783455b730661cfa465e9f2c131fcd96a14d350f563c7b6449670a6e3fc",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:f250c66c6e3f9db26dd04939d6def7b41aec78e42c7683bb6b1435fff8bff06d",
+        "revision": 1
+      }
+    }
+  ]
+}

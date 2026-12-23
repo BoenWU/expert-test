@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000336",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "实现一个请假审批单\n\n1\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41089971867648000\",\"issueCode\":\"T1000336\",\"issueTaskId\":\"41089971947339776\",\"roundKey\":\"41089971922173952\",\"issueRevision\":3,\"title\":\"实现一个请假审批单\",\"description\":\"1\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "request": "实现一个请假审批单\n\n1\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"41089971867648000\",\"issueCode\":\"T1000336\",\"issueTaskId\":\"41089971947339776\",\"roundKey\":\"41089971922173952\",\"issueRevision\":3,\"title\":\"实现一个请假审批单\",\"description\":\"1\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "issueId": "41089971867648000",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-23T09:17:03.249Z"
+}
