@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "app-build:2",
+  "receiptType": "cosmic-app-build",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "app-build",
+  "inputRevision": 1,
+  "stateVersion": 2,
+  "outcome": "passed",
+  "contentHash": "sha256:93fd1cf02d92c5db84cbc88454db9fe8cc1fb3323a1a8e414f0a044631bc6ee6",
+  "createdAt": "2026-12-29T05:56:12.899Z",
+  "timing": {
+    "startedAt": "2026-12-29T05:26:40.530Z",
+    "completedAt": "2026-12-29T05:56:12.899Z",
+    "durationMs": 1772369
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000336/delivery-summary.md",
+      "bytes": 8117,
+      "sha256": "sha256:39bcd2345b2c6e3eae8317c73aa2f8a2e73ee6c3a6e230090cc66ffeeb6f2d60",
+      "title": "假勤管理 — 开发摘要"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "app-build:completion",
+      "status": "passed"
+    }
+  ]
+}

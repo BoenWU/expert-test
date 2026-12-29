@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "cosmic-test-environment/v1",
+  "baseUrl": "https://feature.kingdee.com:1026/feature_vb",
+  "accountId": "2453077976581943296",
+  "source": "app-build verified target",
+  "application": {
+    "appRoot": "C:\\Users\\kingdee\\lingeebuild\\workspaces\\e07cc42fca334b67e68cf72afb3ed85653b0f6b4e083dde85bd8c372cd6456e8\\测试空间001\\.lingee-multi-repo\\tasks\\wi-t1000336\\repos\\repo_cef7b0b534c877db\\app\\kdtest_jqgl",
+    "appCode": "kdtest_jqgl",
+    "appName": "假勤管理",
+    "appId": "6=XH6GC/68+3"
+  },
+  "forms": [
+    {
+      "formNumber": "kdtest_leave_approval",
+      "formName": "请假审批单",
+      "previewUrl": "https://feature.kingdee.com:1026/feature_vb/?formId=kdtest_leave_approval&aiv=7a7e4a8f",
+      "listUrl": "https://feature.kingdee.com:1026/feature_vb/?formId=bos_list&type=list&billFormId=kdtest_leave_approval&aiv=0c99af7b"
+    }
+  ],
+  "summarySha256": "sha256:39bcd2345b2c6e3eae8317c73aa2f8a2e73ee6c3a6e230090cc66ffeeb6f2d60",
+  "environmentFile": "C:\\Users\\kingdee\\lingeebuild\\workspaces\\e07cc42fca334b67e68cf72afb3ed85653b0f6b4e083dde85bd8c372cd6456e8\\测试空间001\\.lingee-multi-repo\\tasks\\wi-t1000336\\repos\\repo_cef7b0b534c877db\\app\\kdtest_jqgl\\_runtime\\test-environment.json",
+  "summary": "已在 TestCloud 云创建应用「假勤管理」及功能分组「请假管理」，新建「请假审批单」表单（仅单据头，无可见分录），配置请假人、部门、请假类型（9 类）、开始日期、结束日期、请假时长（天，1 位小数）、请假事由、附件等字段，以及列表列、单据编号快速搜索、按请假类型/单据状态/开始日期过滤、默认按创建时间倒序；配置了请假时长按首尾自然日自动计算、请假人默认当前用户且只读、部门非空只读、提交与审核的必填及条件校验、暂存/已提交/已审核状态流；菜单 假勤管理 → 请假管理 → 请假审批单 已发布并启用应用。按用户选择暂不编写 Java 插件，依赖 Java 插件的行为（部门自动带出、请假时长 0.5 倍数及自然日上限校验、日期变更即时提示、普通用户/审核人按钮与列表可见范围、未保存前隐藏提交）未实现。",
+  "notes": [
+    "请假时长字段的精度已从默认值调整为 1 位小数（总精度 10），平台保存时提示需同步修改数据库结构；本次未执行 PDM/DDL 同步。",
+    "元数据回读仅证明配置已写入；保存、提交、审核、跨用户列表可见范围等业务运行态尚未验证。",
+    "按用户选择「暂不编写 Java 插件」，依赖 Java 的联动、校验、权限范围与按钮控制未实现，已列入尚未完成项。",
+    "附件字段 kdtest_attachment 保留为单据字段，界面中隐藏其字段控件，仅展示单据下方附件区。"
+  ],
+  "deliveryScope": {
+    "completed": [
+      {
+        "itemId": "F-f3f8dc2486c4"
+      },
+      {
+        "itemId": "F-dff0c8b546c7",
+        "evidence": [
+          "字段 kdtest_start_date（DateField，必填）回读存在；submit 操作已配置开始日期为空拦截校验与 MustInputValidation。"
+        ]
+      },
+      {
+        "itemId": "F-9139627fedb6",
+        "evidence": [
+          "字段 kdtest_end_date（DateField，必填）回读存在；submit 操作已配置结束日期为空拦截校验与 MustInputValidation。"
+        ]
+      },
+      {
+        "itemId": "F-2f583c6a8667",
+        "evidence": [
+          "字段 kdtest_reason（TextAreaField，必填）回读存在；submit 操作已配置请假事由为空拦截提示「请假事由不能为空」。"
+        ]
+      },
+      {
+        "itemId": "F-d66cde1223c8",
+        "evidence": [
+          "字段 kdtest_attachment（AttachmentField，非必填）已创建；界面保留单据下方附件面板 attachmentpanel，并隐藏基本信息中的附件字段控件。"
+        ]
+      },
+      {
+        "itemId": "F-c4db9582aff0",
+        "evidence": [
+          "configureList 已保存并读回 quickSearch=[billno]（单据编号快速搜索）。"
+        ]
+      },
+      {
+        "itemId": "F-f3f8dc2486c45ff40a",
+        "evidence": [
+          "configureList 已保存并读回 commonFilters 包含 kdtest_leave_type（请假类型）。"
+        ]
+      },
+      {
+        "itemId": "F-5377a872ab2b",
+        "evidence": [
+          "configureList 已保存并读回 commonFilters 包含 billstatus（单据状态，状态项：暂存/已提交/已审核）。"
+        ]
+      },
+      {
+        "itemId": "F-dff0c8b546c7b66d73",
+        "evidence": [
+          "configureList 已保存并读回 commonFilters 包含 kdtest_start_date（开始日期）。"
+        ]
+      },
+      {
+        "itemId": "F-cbe7e0d2dda4",
+        "evidence": [
+          "configureList columnsOnly 已保存并读回 9 列顺序：单据编号、请假人、部门、请假类型、开始日期、结束日期、请假时长（天）、请假事由、单据状态。"
+        ]
+      },
+      {
+        "itemId": "F-82c0fb3b7003",
+        "evidence": [
+          "configureList 已保存并读回 sort createtime=DESC（默认按创建时间倒序）。"
+        ]
+      },
+      {
+        "itemId": "R1",
+        "evidence": [
+          "submit 操作 ConditionValidation 已配置：kdtest_leave_type 为空时拦截并提示「请假类型不能为空」，getOperation 读回确认。"
+        ]
+      },
+      {
+        "itemId": "R2",
+        "evidence": [
+          "submit 操作已配置开始日期/结束日期为空拦截提示（「开始日期不能为空」「结束日期不能为空」）并启用 MustInputValidation，getOperation 读回确认。"
+        ]
+      },
+      {
+        "itemId": "R5",
+        "evidence": [
+          "submit 操作 ConditionValidation 已配置：请假事由为空时拦截并提示「请假事由不能为空」，getOperation 读回确认。"
+        ]
+      },
+      {
+        "itemId": "R7",
+        "evidence": [
+          "bizRule 6=XIKHAPZIME 已配置并验证：kdtest_leave_days = (DATEDIF(kdtest_start_date, kdtest_end_date, \"D\") + 1)，两个日期字段触发属性回读 verified。"
+        ]
+      },
+      {
+        "itemId": "R8",
+        "evidence": [
+          "请假人 Lock=new,edit,submit,audit（全状态只读）；formRule 6=XIS/NK01+W 已配置：部门非空时锁定部门，回读 verified。"
+        ]
+      },
+      {
+        "itemId": "R9",
+        "evidence": [
+          "业务字段布局 Lock=submit,audit（已提交/已审核锁定）；submit 操作保留模板校验 billstatus='A'（仅暂存可提交，防重复提交）；表单删除按钮与列表删除按钮已隐藏；撤销/反审核操作已删除。"
+        ]
+      },
+      {
+        "itemId": "R10",
+        "evidence": [
+          "audit 操作保留模板校验 billstatus='B' 并新增 billstatus<>'B' 拦截提示「单据状态不是已提交或无审核权限，不能审核」，getOperation 读回确认；审核操作绑定平台权限项（permissionItemId 存在）。"
+        ]
+      },
+      {
+        "itemId": "R13",
+        "evidence": [
+          "billstatus 模板 DefValue=A（暂存）回读确认；submit 参数 Value=B、audit 参数 Value=C 回读确认；保存操作 MustInputValidation 已设置 SkipMustInput=true 允许暂存不校验业务必填。"
+        ]
+      },
+      {
+        "itemId": "R14",
+        "evidence": [
+          "部门字段在新增/暂存可编辑，非空时由规则锁定；submit 操作已配置部门为空拦截提示「部门不能为空」，读回确认。"
+        ]
+      },
+      {
+        "itemId": "R16",
+        "evidence": [
+          "submit 操作 ConditionValidation 已配置：部门为空时拦截并提示「部门不能为空」，getOperation 读回确认。"
+        ]
+      },
+      {
+        "itemId": "D1",
+        "evidence": [
+          "应用 kdtest_jqgl（假勤管理，appId 6=XH6GC/68+3）已在 TestCloud 云创建/绑定并完成启用（archive.json 与 getApp 回读）。"
+        ]
+      },
+      {
+        "itemId": "D2",
+        "evidence": [
+          "功能分组 请假管理（6=XHL71FNR7E，addUnit 读回 verified）；菜单 请假管理（6=XJ0A2ZVLV7）→ 请假审批单（6=XJ0XEMYWLN，formId 6=XHRL/YO1ES）已创建并读回；publishApp enable 已执行。"
+        ]
+      },
+      {
+        "itemId": "D4",
+        "evidence": [
+          "请假时长为 DecimalField，Scale=1（支持 0.5 天粒度），标题「请假时长（天）」；R7 首尾自然日自动计算规则已配置。"
+        ]
+      },
+      {
+        "itemId": "D5",
+        "evidence": [
+          "请假类型 ComboField 9 个选项读回一致：年假、事假、病假、调休、婚假、产假、陪产假、丧假、其他。"
+        ]
+      },
+      {
+        "itemId": "D6",
+        "evidence": [
+          "请假事由为 TextAreaField 且必填，提交非空校验已配置；附件为 AttachmentField 非必填。"
+        ]
+      },
+      {
+        "itemId": "D7",
+        "evidence": [
+          "标准单据保存/提交/审核操作与状态项 A 暂存、B 已提交、C 已审核回读确认；审核校验已配置并绑定权限项；撤销/反审核操作已删除。"
+        ]
+      },
+      {
+        "itemId": "D9",
+        "evidence": [
+          "HTML 界面原型已由需求阶段交付：docs/wi-t1000336/prototype/index.html。"
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "itemId": "F-288ef0ef023f",
+        "category": "decision",
+        "reason": "请假人口径（D10，来源：专家建议，未经用户确认）待确认；已按当前口径配置请假人字段（人员引用、必填、默认当前登录用户、全状态只读）。"
+      },
+      {
+        "itemId": "F-28ef43753320",
+        "category": "decision",
+        "reason": "部门取值口径（D10，来源：专家建议，未经用户确认）待确认；已按当前口径配置部门字段（业务单元引用、必填、非空只读规则、提交非空校验），部门自动带出未实现（需 Java 插件，用户选择暂不编写）。"
+      },
+      {
+        "itemId": "F-667aac7e1c52",
+        "category": "decision",
+        "reason": "请假时长口径（D11，来源：专家建议，未经用户确认）待确认；已按当前口径配置请假时长字段（1 位小数、必填、按首尾自然日自动计算的公式规则、提交空值/非正数校验），0.5 倍数与自然日上限校验未实现（需 Java 插件，用户选择暂不编写）。"
+      },
+      {
+        "itemId": "R3",
+        "category": "implementation",
+        "reason": "提交时「结束日期不得早于开始日期」的拦截校验已配置；日期变更时的即时提示未实现，需要 Java 表单插件或客户端规则，用户选择暂不编写 Java 插件。"
+      },
+      {
+        "itemId": "R4",
+        "category": "implementation",
+        "reason": "提交时请假时长为空或小于等于 0 的拦截已配置；不是 0.5 的整数倍、超过首尾自然日天数两项校验未实现，需要 Java 操作插件，用户选择暂不编写 Java 插件。"
+      },
+      {
+        "itemId": "R6",
+        "category": "implementation",
+        "reason": "请假人默认当前登录用户且全状态只读已配置；按人员档案部门分录（优先非兼职首条，否则首条）自动带出部门的联动未实现，需要 Java 表单/操作插件，用户选择暂不编写 Java 插件。"
+      },
+      {
+        "itemId": "R11",
+        "category": "implementation",
+        "reason": "当前用户不具有审核权限时列表仅返回本人单据的数据范围过滤未实现，需要 Java 列表插件，用户选择暂不编写 Java 插件。"
+      },
+      {
+        "itemId": "R12",
+        "category": "implementation",
+        "reason": "具有审核权限时列表返回待审核、经其审核及本人单据的数据范围过滤未实现，需要 Java 列表插件，用户选择暂不编写 Java 插件。"
+      },
+      {
+        "itemId": "R15",
+        "category": "implementation",
+        "reason": "未保存前不提供提交操作未能通过元数据规则表达（单据状态默认 A 且空值条件不被规则写入支持）；新增单据保持默认暂存，需 Java 表单插件实现，用户选择暂不编写 Java 插件。"
+      },
+      {
+        "itemId": "D3",
+        "category": "implementation",
+        "reason": "本人单次请假与无可见分录的表单结构已具备；其中所属部门自动带出未实现，依赖 Java 插件，用户选择暂不编写 Java 插件。"
+      },
+      {
+        "itemId": "D8",
+        "category": "implementation",
+        "reason": "按审核权限区分列表可见范围的数据权限过滤未实现，依赖 Java 列表插件，用户选择暂不编写 Java 插件；普通用户新增/提交本人单据与审核权限操作项沿用平台默认权限配置。"
+      }
+    ],
+    "evidence": [
+      "字段 kdtest_leave_type（ComboField，必填）回读存在；getProperties 回读 9 个选项：年假、事假、病假、调休、婚假、产假、陪产假、丧假、其他。"
+    ]
+  },
+  "requirementsBaseline": {
+    "path": "请假审批单-PRD.md",
+    "sha256": "sha256:f369a3078a7b8a44c5f8a28b6541b4f0371f08998c5c70b41382d56ae4463573",
+    "revision": 1,
+    "semanticHash": "sha256:851b70389442af967dbb52a2adb68fc5ac798238166ab98490a3920daa3d38ef",
+    "itemHashes": {
+      "F-288ef0ef023f": "sha256:54f3bc4c9c0411e85f4cb13dc72020f80934131f7cd07124b2225131128c2a1c",
+      "F-28ef43753320": "sha256:24a41457a67fafa6b172ff7628f2cd964826d12a594bc76c8f675dcc74c71895",
+      "F-f3f8dc2486c4": "sha256:6f97dfb040b29a0e64a805bde218b556b60e229c8aea737e0cd004bff81e4fca",
+      "F-dff0c8b546c7": "sha256:032c72bae167e02e1c2d1f40865f7169779badab447983a02a53148d39271f81",
+      "F-9139627fedb6": "sha256:a5e69d332ed18d8d9b985d72c4d5262ab1e3798421a180a2a8a413a2782faffb",
+      "F-667aac7e1c52": "sha256:eea8021d7baba8962d75ad8eb0139469aa2218715264dd3c291382cf3eaab518",
+      "F-2f583c6a8667": "sha256:695f7b4493d7567d79425d6c43fcd2163a58efbe310b4e57d6add093036bbfb3",
+      "F-d66cde1223c8": "sha256:55f8bbe1c2d0a2243595ffdba6706c928800ecf18d9b764f81d18c122dd4fad9",
+      "F-c4db9582aff0": "sha256:72d12ca3ef282d175130ca30320291f35e41974b9f6118cef5bf4ddbbf7ee92a",
+      "F-f3f8dc2486c45ff40a": "sha256:6094f8c9ac6e9908e962779f67a57f7453d37cf7ef38ecb4e9063d0d02d04a6f",
+      "F-5377a872ab2b": "sha256:34968b0e022bf48f6bd475a98f92239c5c8c4f2c6d40583a36213b5d80c1f3a9",
+      "F-dff0c8b546c7b66d73": "sha256:5331cd732996b1cdcd7728d21c17d03b8f786347acfeb68b59b8d9ea0d2884b1",
+      "F-cbe7e0d2dda4": "sha256:f2ad4a0d8b61cb7e18287dae4f4391db27bf9d69bf612c1158c8d8ef0e789429",
+      "F-82c0fb3b7003": "sha256:eb53e166c173bb24ab6946b84c851fce39c411607d9c82ab6d179bac7af5e792",
+      "R1": "sha256:d5314e2810907c04b998acefb6e2b159d860b9f4cedd1522ccbe3e73a556bb65",
+      "R2": "sha256:89348539ade6c4cabeefc195d963c12014cbc10d2ba775929b6908912fea865c",
+      "R3": "sha256:41d00bca2efb8f07d45f895f31fdaff4529a96f17bddde0821e5d335f805d396",
+      "R4": "sha256:a18437335ec74e26c997e043e14aaca807370f64f1d0997a7aa77e92d11d437e",
+      "R5": "sha256:e89b3150b1b4244402d2409ec19fbea8493e1ad9b2987b3071a542a184757b67",
+      "R6": "sha256:fa65d9d1ecea20e23ea151c7e84a27ab56f90eb0db44ce68be561a355a81076b",
+      "R7": "sha256:4869c90e3ea18db404a3ce26b4e941bcbff235b0ddfb240f456f3767c31366e2",
+      "R8": "sha256:588bfe07c5d8c6a724ac836d5747876a40f463d4481b92b161d349188bf5317d",
+      "R9": "sha256:11caeef034c8a633c884b19ef8d218785a2689ac8c7adcb2c9b7dea2acf048c8",
+      "R10": "sha256:39e0c14dd4483bffa4979c03fe0aac84680e3afac18f9caefe4cd76d43a66a11",
+      "R11": "sha256:cc8542f13493078bf720d5ac4a80b5ad4fc2cb30cfcc76d3f10ecbe3c42b03b5",
+      "R12": "sha256:c6b52783febbbc286da853429294c19d705945cc589d78799390106ad7d9c333",
+      "R13": "sha256:f0eb0462fd9a81e7ddf96838ffef528d94253aadd5e99ab50c169f7dd9e30dc2",
+      "R14": "sha256:6b2fe9ee7c558ad37430d2f65aaa4e3546cadd280e80f42da398a56099a2cf41",
+      "R15": "sha256:3f9aa0f9bb98f0eb297a1289d3177a843ae5fbb4981a00ce8c73f421be82531e",
+      "R16": "sha256:2fdad0df35e1d562a54d0160d5c5ac65a2330630ee5011b33bf9e2421300e64a",
+      "D1": "sha256:915bc964ccce0897f2ec5d92c211017dd3c0e81a99248bb21a592b1333053b31",
+      "D2": "sha256:906f1b77fe8cb53393a01eca735c5f3af57a228c2fa96efb1cc42f7314aee5ef",
+      "D3": "sha256:eff80940e8538748891a80bf76de27dc1e6a253edd6bf3affabcf61050ca2e16",
+      "D4": "sha256:57193a211c17096d240e6c5a8122985a2aff969dd8725df74f7aaca88030941f",
+      "D5": "sha256:d8b4153e29d112c4d4f3e2f6245b8fecb6165551cd713d37a2047eca0a95e2bf",
+      "D6": "sha256:bf0f8eaed584a02bbca15f11a97a90c47f28e74e4b4a0f075fc6d238fdafe02c",
+      "D7": "sha256:e105ef38791a9c47ea8d0b4a339d705ac357637d45bbd33d74b36abeb5612b40",
+      "D8": "sha256:e1dc98a0b7011e44a2c306485d1847ab1599bd02500825f1e634fec68393c768",
+      "D9": "sha256:3b1068bd73b0b01ceb319053eecd11b9d54085a0d387c85773a26fdce8f2c13a",
+      "D10": "sha256:dfc7b9d5a2ac74bcb83a0f2ead0af66ef0a9da6785f445042f84c1fb9fb67817",
+      "D11": "sha256:c60044292beb65170668afb46bb2cc433fe9f854e95d55edede7a5240ed7c369",
+      "D12": "sha256:e816ba06af7d1409599abf6e1a9c5c077e07b7483fbd636964fca9224131974d",
+      "D13": "sha256:9196fa8e8240d5c9164541837d2dd62305c02ff712a4e1efa3d617d9817d4df5",
+      "D14": "sha256:3b9ecc03e6e50ebcc10c0759b70cfccd4402d35d11d4bd7680f80ae46f5f86c6",
+      "D15": "sha256:418b92b83a8f041484ea6fcf750cca9ea895facf77931c6f24d46efde8951739",
+      "D16": "sha256:fe12391e8b9e7e3f74618889b7f3f7a268665be1f09bc61783806d96f2220768",
+      "D17": "sha256:a1b1b9b6e0cf6bc147bb11c01cbfde10066a893f1143fa018b55a4eb7a06f67d",
+      "AC-01": "sha256:38ccf174dcbbb3e8a6907d4095d4cfb7b8974da0c8754b6b09d3878661495ad3",
+      "AC-02": "sha256:6e697ba42dfccc8a27f2e0b7fd3d3e07cd80f1dd754f313224cd3acec667a1d0",
+      "AC-03": "sha256:e1fb649bff427c6200d641e4195706c1129079ce7d0a870a356a7b9e70cdf926",
+      "AC-04": "sha256:fd1bd0e738d3870de2a46c061101a0f46ceec6fc9ded505f40af97ca48d0493f",
+      "AC-05": "sha256:97f84d21f634a7162139c0d116b46c42bcc1458df005893f2f1c8a76260e90fb",
+      "AC-06": "sha256:ed39e4124812f3fb0dc9b3bd72be5ff960deef0e032efaf5ec53df69d9122a4b",
+      "AC-07": "sha256:2e2bdcfa6ff1fa4732d27814d1c1b494446300006629e105361f879c02aa0731",
+      "AC-08": "sha256:bd0a7a06dc3a9d9e7744ec8bc1d1e7748920ccedee78473aea5ecb74b6f94ed6",
+      "AC-09": "sha256:79f574367408f00b413ec4c6cf534d15f9748b04fa5cabe06cfabd880f404901",
+      "AC-10": "sha256:4c7b40baba571af034e228aa64d3840a08fa8b71f7403d79c8a21a5ba93f0242",
+      "AC-11": "sha256:227dc15f42b6cd6bc0ce83c0d8c2111e31170034275e0e1bb83e3d7c02fdb9ec",
+      "AC-12": "sha256:8e787174ae020c9b33ff96d54b3c3aedc88df1a55d4762402877b6c96dfdab88",
+      "AC-13": "sha256:aa8087ad67c613424d2d2036287224ccd030d1bce62278041d669f6325fda32f",
+      "AC-14": "sha256:eb14d8a323cbd6923e30c1a6d3fb71b6473f71a7403efe12b859a35094a86bf5"
+    },
+    "sourceContentHash": "sha256:f369a3078a7b8a44c5f8a28b6541b4f0371f08998c5c70b41382d56ae4463573"
+  }
+}
