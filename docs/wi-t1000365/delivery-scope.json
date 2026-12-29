@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "cosmic-test-environment/v1",
+  "baseUrl": "https://feature.kingdee.com:1026/bos_baseline_a",
+  "accountId": "1936425817424793600",
+  "source": "app-build verified target",
+  "application": {
+    "appRoot": "/Users/kingdee/lingeebuild/workspaces/e07cc42fca334b67e68cf72afb3ed85653b0f6b4e083dde85bd8c372cd6456e8/测试空间002/.lingee-multi-repo/tasks/wi-t1000365/repos/repo_cef7b0b534c877db/app/kdtest_lingee_test_0612",
+    "appCode": "kdtest_lingee_test_0612",
+    "appId": "5V3AH=JLPH6G"
+  },
+  "forms": [
+    {
+      "formNumber": "kdtest_purchas_inbound",
+      "formName": "采购入库单",
+      "previewUrl": "https://feature.kingdee.com:1026/bos_baseline_a/?formId=kdtest_purchas_inbound&aiv=922dafe2",
+      "listUrl": "https://feature.kingdee.com:1026/bos_baseline_a/?formId=bos_list&type=list&billFormId=kdtest_purchas_inbound&aiv=9e228116"
+    }
+  ],
+  "summarySha256": "sha256:6284d30b6804903df572e49055205e7645f3936ed25067189d597c75dee94af0",
+  "environmentFile": "/Users/kingdee/lingeebuild/workspaces/e07cc42fca334b67e68cf72afb3ed85653b0f6b4e083dde85bd8c372cd6456e8/测试空间002/.lingee-multi-repo/tasks/wi-t1000365/repos/repo_cef7b0b534c877db/app/kdtest_lingee_test_0612/_runtime/test-environment.json",
+  "summary": "在应用 kdtest_lingee_test_0612 下新建“采购入库”功能分组与“采购入库单”单据，包含表头业务字段与入库明细 13 个业务列；配置了入库日期默认当天、金额=入库数量×单价、数量合计与金额合计汇总；列表保留 9 列并支持单据编号模糊搜索与供应商、入库日期区间、单据状态查询，默认按入库日期倒序；提交时校验表头必填字段并给出指定提示，审核、删除、反审核按单据状态拦截并给出指定提示；移除了平台自带的撤销操作并新增独立的反审核工具栏按钮。",
+  "notes": [
+    "为满足平台数量字段必须与计量单位配对的约束，表头新增隐藏的“数量单位”辅助字段，不在界面显示。",
+    "跨单据业务规则（单据编号保存唯一性、分录逐行必填、超收控制、审核/反审核回写采购订单已入库数量、选单带出、供应商变更清空分录、空白行忽略）需要平台 Java 扩展实现，本次尚未编写，对应规则条目已登记为待实现。",
+    "部分需求条目依赖尚未经用户确认的专家建议口径（如字段精度、必填范围、超收比例、列表排序等），未在本阶段声明完成。",
+    "以上为配置写入与核验结果，尚未执行运行时浏览器业务验收。"
+  ],
+  "deliveryScope": {
+    "completed": [
+      {
+        "itemId": "F-a5f39b8cda72"
+      },
+      {
+        "itemId": "F-a1e1032cc83f",
+        "evidence": [
+          "model.create verified header field 采购员 kdtest_purchaser (UserField)"
+        ]
+      },
+      {
+        "itemId": "F-990c5c75da65",
+        "evidence": [
+          "model.create verified header field 备注 kdtest_remark (TextField)"
+        ]
+      },
+      {
+        "itemId": "F-dc61f50e6680",
+        "evidence": [
+          "model.create verified header field 入库数量合计 kdtest_qtytotal (QtyField)",
+          "setSummaryToField verified 入库数量 -> 入库数量合计"
+        ]
+      },
+      {
+        "itemId": "F-ec2e8d8f32a4",
+        "evidence": [
+          "model.create verified header field 金额合计 kdtest_amounttotal (AmountField)",
+          "setSummaryToField verified 金额 -> 金额合计"
+        ]
+      },
+      {
+        "itemId": "F-f885ca35bb72",
+        "evidence": [
+          "model.create verified entry field 物料编码 kdtest_material (BasedataField bd_material) with carry name->materialname"
+        ]
+      },
+      {
+        "itemId": "F-53597dd4974a",
+        "evidence": [
+          "model.create verified entry field 物料名称 kdtest_materialname mapped via carry"
+        ]
+      },
+      {
+        "itemId": "F-0935cd02c0b5",
+        "evidence": [
+          "model.create verified entry field 计量单位 kdtest_unit (UnitField)"
+        ]
+      },
+      {
+        "itemId": "F-bce6b249902f",
+        "evidence": [
+          "model.create verified entry field 订单数量 kdtest_orderqty (QtyField)"
+        ]
+      },
+      {
+        "itemId": "F-25bf3eab61e0",
+        "evidence": [
+          "model.create verified entry field 已入库数量 kdtest_invqty (QtyField)"
+        ]
+      },
+      {
+        "itemId": "F-c4e049a05426",
+        "evidence": [
+          "model.create verified entry field 行备注 kdtest_entryremark (TextField)"
+        ]
+      },
+      {
+        "itemId": "F-c4db9582aff0",
+        "evidence": [
+          "model.create listConfiguration quickSearch billno verified fastsearchgridview.billno"
+        ]
+      },
+      {
+        "itemId": "F-8c1f76da7faa3d5c2f",
+        "evidence": [
+          "model.create listConfiguration commonFilters supplier verified filtergridview.kdtest_supplier"
+        ]
+      },
+      {
+        "itemId": "F-9f12c0d1864e",
+        "evidence": [
+          "model.create listConfiguration commonFilters indate verified CommonDateFilterColumnAp"
+        ]
+      },
+      {
+        "itemId": "F-5377a872ab2b",
+        "evidence": [
+          "model.create listConfiguration commonFilters billstatus verified filtergridview.billstatus"
+        ]
+      },
+      {
+        "itemId": "F-c827a342f2ca",
+        "evidence": [
+          "configureList verified 9 columns with columnsOnly"
+        ]
+      },
+      {
+        "itemId": "R2",
+        "evidence": [
+          "ensureOperationValidation verified on submit: six header required checks with messages <字段名>不能为空"
+        ]
+      },
+      {
+        "itemId": "R3",
+        "evidence": [
+          "ensureFieldCalculation verified 入库明细 金额 = 入库数量 × 单价"
+        ]
+      },
+      {
+        "itemId": "R4",
+        "evidence": [
+          "setSummaryToField verified 入库数量->入库数量合计 and 金额->金额合计"
+        ]
+      },
+      {
+        "itemId": "R12",
+        "evidence": [
+          "ensureOperationValidation verified on delete blocked with message 已提交或已审核的单据不允许删除"
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "itemId": "F-5c2977ae0577",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-8c1f76da7faa",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-b1cc44928d2c",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-eb816d50e19b",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-b54058d2be89",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-bba92f06fea3",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-cb6b02bbea12",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-17115a61fc2a",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-eb816d50e19b1a34d8",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-99b06475d1bd",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-437458c10f2f",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-19edb1174e3f",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-8a4105b930d1",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-4a701f36c168",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "R1",
+        "reason": "单据编号为空由平台保存必填校验承载；保存时编号唯一性及“单据编号已存在”提示需要 Java 扩展，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R5",
+        "reason": "提交时至少一条有效分录、空白行忽略需要 Java 校验插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R6",
+        "reason": "按订单未入库数量与超收比例控制超收需要 Java 校验插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R7",
+        "reason": "审核通过后回写采购订单行已入库数量需要 Java 操作插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R8",
+        "reason": "反审核时冲回采购订单行已入库数量需要 Java 操作插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R9",
+        "reason": "选择采购订单行后带出物料、单位、数量等需要 Java 插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R10",
+        "reason": "表头供应商变化清空分录需要 Java 插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R11",
+        "reason": "已审核只读由平台锁定承载；按状态仅保留反审核、退出的工具栏显隐规则尚未配置",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R13",
+        "reason": "分录行逐行必填与数量大于 0 校验需要 Java 校验插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R14",
+        "reason": "审核时校验采购订单行关闭/终止需要 Java 操作插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R15",
+        "reason": "已提交只读由平台锁定承载；按状态仅保留审核、反审核、退出的工具栏显隐规则尚未配置",
+        "category": "implementation"
+      },
+      {
+        "itemId": "R16",
+        "reason": "新增空白分录行默认取表头仓库需要 Java 插件，尚未实现",
+        "category": "implementation"
+      },
+      {
+        "itemId": "澄清",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "澄清-2",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "澄清-5",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "只读发现",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "只读发现-2",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "只读发现-3",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "待用户确认",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "D1",
+        "reason": "No implementation evidence supplied",
+        "category": "implementation"
+      },
+      {
+        "itemId": "D12",
+        "reason": "No implementation evidence supplied",
+        "category": "implementation"
+      }
+    ],
+    "evidence": [
+      "model.create verified header field 入库日期 kdtest_indate",
+      "setDefValueDesign verified 入库日期 default getToday"
+    ]
+  },
+  "requirementsBaseline": {
+    "path": "采购入库单-PRD.md",
+    "sha256": "sha256:fb3172b8b332967db7b8900bf86d4f6f7a345f0c354626b452081b39e1e76535",
+    "revision": 1,
+    "semanticHash": "sha256:9ec572acfb24279154659426246e248eaee7cecda5bec8fd8ecb995ac6b5bf7a",
+    "itemHashes": {
+      "F-5c2977ae0577": "sha256:e451d87fdd7d97e1110feaffc276d30eb067ae72f8d1fef81180cc4a4e1612d8",
+      "F-8c1f76da7faa": "sha256:c955e57869100daa947784d2c2ff893d808db10f9f9da5a18ce6c2fe979838e1",
+      "F-b1cc44928d2c": "sha256:b121e31d85e2ede4f49e461dff8dca8a75a6bdfb82be3a8f7adc4792fe324006",
+      "F-eb816d50e19b": "sha256:8d1c56023ffa27a91665471f6734b362bba248dd6fb9b372468d53eb28c64694",
+      "F-a5f39b8cda72": "sha256:30cc3526291db8752d663c30fae962bf2f0779f3533164c7fffd75bac12de305",
+      "F-a1e1032cc83f": "sha256:888817ca9c2f6d353f166d17bdb53c9b37f9785074ccbfcf88af813650512a10",
+      "F-b54058d2be89": "sha256:2e9b7874fc01f24c2b21eb2f886f3aa1a6563bf94bd841930b4d721920f273bb",
+      "F-bba92f06fea3": "sha256:2b1e5d675d2113f318ea48257a0d9ea78cead457fb60907f06a5ab20e73fd60e",
+      "F-990c5c75da65": "sha256:640efccc4b5d6eaf84b1a102ac89f3f9c3c92a2741848db7c7f054e10abbb8f7",
+      "F-dc61f50e6680": "sha256:55a740e45d343f0189e5a39f671a16afb0a49d9db2d9a5c6596f81360a2b2b5a",
+      "F-ec2e8d8f32a4": "sha256:d85e69a6ab18ae5c1478e0f2d93f527063b36a49d16ab1e8b8fca0008906e10f",
+      "F-cb6b02bbea12": "sha256:6ef843e5c4cc1914367f6e66480d8472421c4e65f44f2016b3146519f2e07dee",
+      "F-17115a61fc2a": "sha256:34bd4f2b08fd18a78f7917b88ee1204c49870a13b641e0c7cedea85e8a92e59b",
+      "F-f885ca35bb72": "sha256:627f3e377fe089d2de5012741069849b9900e861e676120c829989deeacf51f5",
+      "F-53597dd4974a": "sha256:22cc72a4138241ee48a4c4796fe04e04d73d3bf9624ecb9ec5aaeaea655d93df",
+      "F-0935cd02c0b5": "sha256:8a8ee9981ae6f67d0bc886434445aee4bf0234e8affb64f1cb55670bc311d56f",
+      "F-eb816d50e19b1a34d8": "sha256:99011af80eb6edc8f47c61953be3e397cd752cca3ec5764eac50b03e310ac535",
+      "F-bce6b249902f": "sha256:906899a64b4cbd56b2b7c45df4fdefb742a9ca305b2878bc12906106460aa16c",
+      "F-25bf3eab61e0": "sha256:02d0e2e27eb6b305fe0dc11da74bcb59af062f37987f03d6c0c4566e5671ba07",
+      "F-99b06475d1bd": "sha256:32646b85b329e61b6b3fbb95ea22aa58cc583b9eab34f9a8c3e2594a686b8f6b",
+      "F-437458c10f2f": "sha256:57365fc617106a9e2a80d44ede0e64a6e5a791abaf5ddd88675af63c2f1407a9",
+      "F-19edb1174e3f": "sha256:4e40e5c991bed8e0b3de5af80d94027118838238f9c679fd5055f7185d13b8cb",
+      "F-8a4105b930d1": "sha256:3de3c6dd6872d10031eaee03a062217f1595de8efb474dc2f583a55810d469d7",
+      "F-c4e049a05426": "sha256:4fc00307e5554d0eb3d5d7ed08b0aff9ae89f489d56bf13c14cc572cbb4b7614",
+      "F-c4db9582aff0": "sha256:db890309b88247bca22706a5fa2353c0e633103340bc617b6962a0ff572a6f4e",
+      "F-8c1f76da7faa3d5c2f": "sha256:be981838245a1d45dfe168f045409d627cd7d2fd5b27a0c270bda2fab5a4393a",
+      "F-9f12c0d1864e": "sha256:6bba251da1165bf3f3f4cdbbdc50d00d0c30475fdc1df0de792926f41df8f8fc",
+      "F-5377a872ab2b": "sha256:e854da616ff3ac554ee188c5e70a32540947592a5d9935b96f58437d7225ced6",
+      "F-c827a342f2ca": "sha256:b2202191a20b42ceaac1348d07c7d2fde019ba9ac9d18bba1b01d60f0f27d80e",
+      "F-4a701f36c168": "sha256:d33a84bc2e43d9e758b37710901c5991d0210af7a45b77b318b4585530c19363",
+      "R1": "sha256:609e552b60e92e558694906f4040cb3636917ded3ca9a11ca19271bc38b62f96",
+      "R2": "sha256:fb393160c379969c3bc0d2027df0419ed7023f82392ffe97050a2408dfa49d2b",
+      "R3": "sha256:4576adde082617ab8c9e8f4f9018546873f4a035deb433ed416412725b489dd9",
+      "R4": "sha256:97fbb9d3c6cdf5da70070a5d81e8e1cf92407423ed477662a2c39612d7d06be6",
+      "R5": "sha256:b8cd8fbcd5c4270ddc23b0d0557189107e26e6ddfc21dec672c2944b312ffb7a",
+      "R6": "sha256:20aad02de8431bb642a9d0d564266236d97a0cc20975f80ba9c60918a34ff186",
+      "R7": "sha256:561ff2bd9afb6c70408c6a69d1d484b23f8285ee091e93ec949f3e4e8ffdaae8",
+      "R8": "sha256:b9dcb7afccdba547b17b578d8ccbd4cd9d10a1508d8ab8505e0c0b3c13a64d2d",
+      "R9": "sha256:33e099ff2e806eabd4aebf2b6252d5da447009e58e5b5ca254a85b748da24d3c",
+      "R10": "sha256:c0aa78b48d1e3c020cdb5b6073716d07667eb6362701bd8572fd0a192c0ebe27",
+      "R11": "sha256:eb4b5bd776964dad356b03766c98e15adf89bb897a302fd4961bd34ac77d4bb2",
+      "R12": "sha256:0d5b7029f44350b4f81fe0268497e5f57f3c1dda86c7bd6a8cbef7c9cb77c504",
+      "R13": "sha256:1567b4f8e3c8ddeed58923130f381fb9c5bf19faa2c9315870db8c3cbaeb16d9",
+      "R14": "sha256:10e4204490728775aab0e64c0f639f76e39780af7f2dc5412a1d34e7f36a47c1",
+      "R15": "sha256:5207af0090bd894dcd68583ccb39e9d14e25587705a427d8a3d3bc5951594ab1",
+      "R16": "sha256:c7daa339ee4888930379fb421db86848346e3d6b4f377d431454a23e4a5fadb3",
+      "澄清": "sha256:ee349137692da94b2e5a280b0d7f51751c773af2c05e7b2a73cd3f594439abf7",
+      "澄清-2": "sha256:25989ba084d079ee2220c77c28e34060dc46d8b2e4e9109541a99861194c2bc1",
+      "澄清-3": "sha256:81195cdeb3e073361f0817560ad8c9ec2661476b03fe7379bb1aabb9238a3655",
+      "澄清-4": "sha256:e6a825786b67e6fef943a56e21810ef99076f8416a802b67117ee7b896435aa1",
+      "澄清-5": "sha256:4739aebec5f70a839d94b604c600f7ba32307ee28419e526a21946c217a6e045",
+      "只读发现": "sha256:c51b5c8f1f60183d9c64c89e10c7bf73f32add95051a8b53128d5ac27afac40d",
+      "只读发现-2": "sha256:57a65597cef98583581ca929ef01e5fdd2121cbf74f5bf64d70b144641d372c2",
+      "只读发现-3": "sha256:aa231ee3c7098ca5ac6ae41270b1618891a095b84ee10f7a7d959dbe914f8981",
+      "原型": "sha256:0058c71a6d873b14b4f9b60f77107e7b91a12a92bf1b8322f3d9f460cfb41534",
+      "待用户确认": "sha256:e9bddbebf763b1c1f118f5e056dc4b719720539c0fda5017501338cd0da0a177",
+      "评审": "sha256:3d85b01e7985e2c94da0a5b2d9020582dc93e3595b9447b7dffa0bc0cc174214",
+      "D1": "sha256:96e30b7aee0df656c7acc581cc5a5f50ce158b3bf6640c2a9e15842e052649c6",
+      "D2": "sha256:9a192d7790664e96b8b4bab77ad8ab8c3e24e3da48e540a3946282e83e4a0ece",
+      "D3": "sha256:d7858b66a3c1157737fbb596bf227d4bff432bf74b73e4b84795d1085c75623f",
+      "D4": "sha256:2b732d5da8b7dbcea15162bf2117a624bdb87eb90ddc1ca34ff74a02e2765b9b",
+      "D5": "sha256:3fb33524c807d2704a81d336f3a083fd01f9334080164913840ed43886f31e30",
+      "D6": "sha256:b6cfa9db77c819cb1041d11847b4f1410ad5c9ca2bc3a5b93bd9d35c35dd3a14",
+      "D7": "sha256:03f1d01e6df5188100f4743eb146dfcc27b063ff265439e34f48603f0c3766d4",
+      "D8": "sha256:98303d8e5063d9e006638ec24f5299e767783df472d515df495cde4a30b54f03",
+      "D9": "sha256:9aae4e4142e06063963f614de6c7c693fe911a0a3f75389a83385ffbc76657ae",
+      "D10": "sha256:f3ba85ba88561b9d23c501b8a1dde19013b15478f1797d0a3fc0638264170ba9",
+      "D11": "sha256:11c2fedeb8fcf89e597117432710864e26b3f59228e9853b79d8e70443921b6f",
+      "D12": "sha256:b7ba5eafeee9ef7779d216da77e9c67cad6577af2ec0a1b52494cf0d7e64e082",
+      "D13": "sha256:c661667deb35205431549a7d33c918f183fc28f02222374c8870b241f474d5eb",
+      "D14": "sha256:943ed031f238bcf419059c303f06298c3656b9d87de77c3d798af3155ec0643c",
+      "D15": "sha256:cc6c37e9d97261b701dba065c6b66e78f99a751dd587701f72a1e52fd648af17",
+      "D16": "sha256:67199565829a180e1664f3a26b527b4ed848284ad174cd1a2aa77139a72ac0ae",
+      "D17": "sha256:b4675cd6f1232a0b5bb8940716d1bee6f79e0fcb2f78b3b7865038b04675bfd1",
+      "AC-01": "sha256:901c3ca851cf7fd97b4bf7e80d56641eedd58050fada42dc88126bdabd7d183a",
+      "AC-02": "sha256:ccbb6dcbdbfe304be62612f2b57a0f5c064be2caecc08b00576ac1aaeceb70df",
+      "AC-03": "sha256:7802dc955dbf00dde53f27d510232ce0397e0b82c41efd8c1a422cb656230825",
+      "AC-04": "sha256:ab85954358a03206467d4f2afa8b96a96c6a81d1c2a7ce8b31c2b5131b9a2205",
+      "AC-05": "sha256:ac4c7e9bbe8899519587a1b53255a9c0a5ee1e9b41d09a086e39a96e1cec504e",
+      "AC-06": "sha256:17644d0e82d1c225c203ca50d7268fc3a4557537d93d2c4668b6d97fcc909012",
+      "AC-07": "sha256:744fb63eda993ea9a62bf7bbdf35f714addab97ae4d401eabcf1afad0ff3b370",
+      "AC-08": "sha256:bf8db3bc42e549f434fd320f0039502e5c96d337272600ca171d813687fbb586",
+      "AC-09": "sha256:4fb4782f1bebc7e23282cb060fd55acbb07f478422ff954306a8c7cbcc226ac8",
+      "AC-10": "sha256:c0b40c97822002f9f24b20349148de1ded392d36d977ca5d8742ba24a5b562e1",
+      "AC-11": "sha256:73cbb52f8d53572ea9de4084ed88cdabf1fb4c20b754eed6111325d23c9f96b0",
+      "AC-12": "sha256:f4826d2b2739d3c89a8fb27da95ea2e42b3be80dc7cd993207c8855c09c7c47f",
+      "AC-13": "sha256:6365db8971e156dc9afa8523a3bc9895bbf26225bdd463b784f059018116c9b8",
+      "AC-14": "sha256:56e4f35ed2900d8380326c96fb820cbd73ae5031dda7ab440af5e6f47b9c2ee2",
+      "AC-15": "sha256:a140f135e89e5f68abb8098877137ab0292d7706fac2519f52a20a2b824c8c6b",
+      "AC-16": "sha256:b908fbf4da1d691e75a9af872434a038e9a07467d3c9caa587b69d0a00fe4ea3",
+      "AC-17": "sha256:afdcda61bcdd6e945ac69d9430d7b08b9b939c6995dea2a63349a9d9fbd342b6",
+      "AC-18": "sha256:0864981aae7b4de8e2f42064cb4c176586b2ace95c033a7f5cd4a9c00d783441",
+      "AC-19": "sha256:846bb2c29630081603dd4707ce9d2c7d628689938602358f5c935ac56b551019",
+      "AC-20": "sha256:478cd9f73f8271ad7f22ad9fb2527f9ecda205944c3bd03e0ccf01eb9ea8a39b"
+    },
+    "sourceContentHash": "sha256:fb3172b8b332967db7b8900bf86d4f6f7a345f0c354626b452081b39e1e76535"
+  }
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>6=XQ//B=/Y+/</MasterId>
+  <Id>6=XQ//B=/Y+/</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdtest_purchas_inbound</Number>
+      <PkId>6=XQWPLIR=8B</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>采购入库单</Name>
+      <Id>6=XQ//B=/Y+/</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdtest_purchas_inbound</Number>
+      <PkId>6=XQWPUC5V53</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>采购入库单</Name>
+      <Id>6=XQ//B=/Y+/</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1798528348185</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

@@ -5,6 +5,11 @@
       "startedAt": "2026-12-29T05:51:32.421Z",
       "completedAt": "2026-12-29T06:33:32.393Z",
       "durationMs": 2519972
+    },
+    "app-build": {
+      "startedAt": "2026-12-29T06:38:13.915Z",
+      "completedAt": "2026-12-29T07:17:54.879Z",
+      "durationMs": 2380964
     }
   }
 }

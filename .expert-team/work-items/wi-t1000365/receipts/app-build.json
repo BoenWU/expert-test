@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "app-build:2",
+  "receiptType": "cosmic-app-build",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "app-build",
+  "inputRevision": 1,
+  "stateVersion": 2,
+  "outcome": "passed",
+  "contentHash": "sha256:3a916b1d8142b3d01d00db89e278c7fcf93f472161d0b6e4cbb180134b6f9b03",
+  "createdAt": "2026-12-29T07:17:54.879Z",
+  "timing": {
+    "startedAt": "2026-12-29T06:38:13.915Z",
+    "completedAt": "2026-12-29T07:17:54.879Z",
+    "durationMs": 2380964
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000365/delivery-summary.md",
+      "bytes": 12234,
+      "sha256": "sha256:6284d30b6804903df572e49055205e7645f3936ed25067189d597c75dee94af0",
+      "title": "kdtestlingeetest0612 — 开发摘要"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "app-build:completion",
+      "status": "passed"
+    }
+  ]
+}
