@@ -1,0 +1,12 @@
+{
+  "command": "getEntityFields",
+  "selector": "im_purinbill",
+  "attempted": true,
+  "ok": false,
+  "result": {
+    "data": null,
+    "errorCode": "NO_PERMISSION",
+    "message": "当前用户没有开发平台权限，请联系管理员。",
+    "status": false
+  }
+}

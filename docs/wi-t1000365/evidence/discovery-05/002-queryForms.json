@@ -1,0 +1,49 @@
+{
+  "command": "queryForms",
+  "selector": "采购组织",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "4143=AGGE3Q2",
+        "formNumber": "bid_org_repair",
+        "formName": "招标采购组织修改",
+        "modelType": "BillFormModel",
+        "appId": "101/HIPCXLPU",
+        "appNumber": "bid",
+        "appName": "招标管理",
+        "cloudId": "d746ccf2000145ac",
+        "cloudNumber": "PUR",
+        "cloudName": "SRM云"
+      },
+      {
+        "formId": "0QYSK8X+=9J1",
+        "formNumber": "src_purorgchg",
+        "formName": "采购组织变更",
+        "modelType": "BillFormModel",
+        "appId": "0DUM2+6E41IA",
+        "appNumber": "src",
+        "appName": "寻源管理",
+        "cloudId": "d746ccf2000145ac",
+        "cloudNumber": "PUR",
+        "cloudName": "SRM云"
+      },
+      {
+        "formId": "3909VWPQ9=G7",
+        "formNumber": "bd_purchaseorg_sch",
+        "formName": "采购组织方案",
+        "modelType": "BaseFormModel",
+        "appId": "0efa1992000000ac",
+        "appNumber": "basedata",
+        "appName": "基础资料",
+        "cloudId": "0QLCSO6KKZC9",
+        "cloudNumber": "BAMP",
+        "cloudName": "基础服务云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

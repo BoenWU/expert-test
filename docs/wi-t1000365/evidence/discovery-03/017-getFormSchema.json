@@ -1,0 +1,22 @@
+{
+  "command": "getFormSchema",
+  "selector": "bd_department",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "formId": "bd_department",
+      "formName": "bd_department",
+      "schemaText": "No metadata found for: bd_department",
+      "formLayout": {
+        "error": "FormMetadata not found: bd_department"
+      },
+      "listLayout": null,
+      "mobFormLayout": null,
+      "mobListLayout": null
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "command": "queryForms",
+  "selector": "结算币别",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

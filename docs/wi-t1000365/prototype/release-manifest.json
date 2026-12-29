@@ -1,0 +1,17 @@
+{
+  "skillVersion": "1.5.0",
+  "templateVersion": "1.5.0",
+  "entryScript": "assets/index-CPTJIXcz.js",
+  "styleSheet": "assets/index-DvF4VpMj.css",
+  "dependencies": {
+    "@kdcloudjs/kdesign": "1.8.74",
+    "react": "18.3.1",
+    "vite": "6.4.3"
+  },
+  "digests": {
+    "index.html": "fb7859494dea96da5aacb67fd4b284e73d3216b97cef1dc10287ee6499250af9",
+    "workspace-bridge.js": "1771f5e55e1fab891166891622fdeb58f4ec3267121ce9b26ac1f09379e64be4",
+    "assets/index-CPTJIXcz.js": "33f0c0b7b9cefc8f718236097174fa4ad9866631f35913fc66b1c58763b82dae",
+    "assets/index-DvF4VpMj.css": "325606e8b6708eb153ca6526bc6d13faaae0799570e0e158a380511c591f859a"
+  }
+}

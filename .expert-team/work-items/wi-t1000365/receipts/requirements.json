@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:68a7fbe8346d1d45dab6b7a49f0449ad45c31e6100d66d48cdcc1881d8667f37",
+  "createdAt": "2026-12-29T06:33:32.394Z",
+  "timing": {
+    "startedAt": "2026-12-29T05:51:32.421Z",
+    "completedAt": "2026-12-29T06:33:32.393Z",
+    "durationMs": 2519972
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000365/prototype/index.html",
+      "bytes": 763,
+      "sha256": "sha256:fb7859494dea96da5aacb67fd4b284e73d3216b97cef1dc10287ee6499250af9",
+      "title": "采购入库单-原型"
+    },
+    {
+      "path": "docs/wi-t1000365/采购入库单-PRD.md",
+      "bytes": 41121,
+      "sha256": "sha256:fb3172b8b332967db7b8900bf86d4f6f7a345f0c354626b452081b39e1e76535",
+      "title": "采购入库单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:artifact-validator",
+      "status": "passed",
+      "detail": "validate-requirements.mjs（非草稿模式）valid=true"
+    },
+    {
+      "checkId": "requirements:review",
+      "status": "passed",
+      "detail": "需求评审智能体首次未通过，14 条意见已全部修订并记录处置，结论修订后通过"
+    },
+    {
+      "checkId": "requirements:prototype",
+      "status": "passed",
+      "detail": "cosmic-deliver.mjs build 成功，check-cosmic.mjs 静态校验通过（route A，无自定义页面，按规则不做浏览器验证）"
+    },
+    {
+      "checkId": "requirements:object-identity",
+      "status": "passed",
+      "detail": "10 个引用对象均在线核实编码与 formId，证据保存于 docs/wi-t1000365/evidence/discovery-01~05"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/lingeebuild/workspaces/e07cc42fca334b67e68cf72afb3ed85653b0f6b4e083dde85bd8c372cd6456e8/测试空间002/.lingee-multi-repo/tasks/wi-t1000365/repos/repo_cef7b0b534c877db/docs/wi-t1000365/采购入库单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:fb3172b8b332967db7b8900bf86d4f6f7a345f0c354626b452081b39e1e76535",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:78ccc7cfa847b278ad1bdef280d7607c645eaafab3bb9e341d9aa1e4d236e2c8",
+        "revision": 1
+      }
+    }
+  ]
+}

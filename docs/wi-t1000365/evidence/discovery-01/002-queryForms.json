@@ -1,0 +1,121 @@
+{
+  "command": "queryForms",
+  "selector": "采购入库单",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "5BPUIT7G4IPX",
+        "formNumber": "im_vmipurinbill",
+        "formName": "VMI采购入库单",
+        "modelType": "BillFormModel",
+        "appId": "=9Q86DR2P+Q",
+        "appNumber": "im",
+        "appName": "库存管理",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "2I=NAZQ7JJ3M",
+        "formNumber": "im_ospurinbill",
+        "formName": "委外采购入库单",
+        "modelType": "BillFormModel",
+        "appId": "=9Q86DR2P+Q",
+        "appNumber": "im",
+        "appName": "库存管理",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "1TB9OIS5Q+LM",
+        "formNumber": "mobim_purinbilledit",
+        "formName": "采购入库单",
+        "modelType": "MobileFormModel",
+        "appId": "1FCCL7T+CPFQ",
+        "appNumber": "mobim",
+        "appName": "移动库存",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "5WT=IH5IPA1A",
+        "formNumber": "kdtest_pur_inbound",
+        "formName": "采购入库单",
+        "modelType": "BillFormModel",
+        "appId": "54ECU7U8RPUQ",
+        "appNumber": "kdtest_beartest1",
+        "appName": "继承发票云",
+        "cloudId": "54ECR1QGO8ST",
+        "cloudNumber": "kdtest_bearTest",
+        "cloudName": "bearTest"
+      },
+      {
+        "formId": "5RXA1NZ20CSY",
+        "formNumber": "kdtest_im_purinbill_ext",
+        "formName": "采购入库单",
+        "modelType": "BillFormModel",
+        "appId": "5OL/L5ZU65Q5",
+        "appNumber": "kdtest_im_ext",
+        "appName": "库存管理",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "1605HFGT66OJ",
+        "formNumber": "im_purinbill",
+        "formName": "采购入库单",
+        "modelType": "BillFormModel",
+        "appId": "=9Q86DR2P+Q",
+        "appNumber": "im",
+        "appName": "库存管理",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "1TB8PDA94Q0D",
+        "formNumber": "mobim_purinbillview",
+        "formName": "采购入库单",
+        "modelType": "MobileFormModel",
+        "appId": "1FCCL7T+CPFQ",
+        "appNumber": "mobim",
+        "appName": "移动库存",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "/DOQI6/6REC7",
+        "formNumber": "im_card_purin",
+        "formName": "采购入库单_卡片",
+        "modelType": "WidgetFormModel",
+        "appId": "=9Q86DR2P+Q",
+        "appNumber": "im",
+        "appName": "库存管理",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "0X4YX4X=+FVI",
+        "formNumber": "im_purinbill_prt_s",
+        "formName": "采购入库单套打模板",
+        "modelType": "PrintModel",
+        "appId": "=9Q86DR2P+Q",
+        "appNumber": "im",
+        "appName": "库存管理",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

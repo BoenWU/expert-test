@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "sessions": {
+    "ses_d3fa56fe5ffePH51w5grQvZPYm": {
+      "sessionId": "ses_d3fa56fe5ffePH51w5grQvZPYm",
+      "executionStageIds": [
+        "requirements"
+      ]
+    }
+  }
+}

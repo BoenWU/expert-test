@@ -1,0 +1,22 @@
+{
+  "command": "getFormSchema",
+  "selector": "bd_employee",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "formId": "bd_employee",
+      "formName": "bd_employee",
+      "schemaText": "No metadata found for: bd_employee",
+      "formLayout": {
+        "error": "FormMetadata not found: bd_employee"
+      },
+      "listLayout": null,
+      "mobFormLayout": null,
+      "mobListLayout": null
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}
