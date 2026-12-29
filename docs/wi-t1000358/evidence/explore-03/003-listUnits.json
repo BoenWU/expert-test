@@ -1,0 +1,67 @@
+{
+  "command": "listUnits",
+  "selector": "kdtest_meta_cover",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "bizAppId": "6+J/4QH1NGVT",
+      "errorCode": null,
+      "message": null,
+      "success": true,
+      "units": [
+        {
+          "bizAppId": "6+J/4QH1NGVT",
+          "children": [],
+          "description": "",
+          "id": "6+J/4QIYQFMV",
+          "isLeaf": "0",
+          "name": "首页",
+          "number": "MainPage",
+          "parentId": "",
+          "seq": 1,
+          "unitType": null
+        },
+        {
+          "bizAppId": "6+J/4QH1NGVT",
+          "children": [],
+          "description": "目标管理",
+          "id": "68E+0PHSXHRD",
+          "isLeaf": "true",
+          "name": "目标管理",
+          "number": "goalmanage",
+          "parentId": "",
+          "seq": 2,
+          "unitType": null
+        },
+        {
+          "bizAppId": "6+J/4QH1NGVT",
+          "children": [],
+          "description": "请假管理",
+          "id": "68EF5YRJGG2W",
+          "isLeaf": "true",
+          "name": "请假管理",
+          "number": "leave_manage",
+          "parentId": "",
+          "seq": 3,
+          "unitType": null
+        },
+        {
+          "bizAppId": "6+J/4QH1NGVT",
+          "children": [],
+          "description": "采购业务单据与流程",
+          "id": "68EHYJI1RH2F",
+          "isLeaf": "true",
+          "name": "采购管理",
+          "number": "purchasemgmt",
+          "parentId": "",
+          "seq": 4,
+          "unitType": null
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000358",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "实现一个采购申请单\n\n实现一个采购申请单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"42867720449970176\",\"issueCode\":\"T1000358\",\"issueTaskId\":\"42867720512884736\",\"roundKey\":\"42867720491913216\",\"issueRevision\":3,\"title\":\"实现一个采购申请单\",\"description\":\"实现一个采购申请单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "request": "实现一个采购申请单\n\n实现一个采购申请单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"42867720449970176\",\"issueCode\":\"T1000358\",\"issueTaskId\":\"42867720512884736\",\"roundKey\":\"42867720491913216\",\"issueRevision\":3,\"title\":\"实现一个采购申请单\",\"description\":\"实现一个采购申请单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[],\"upstreamArtifacts\":[]}",
+  "issueId": "42867720449970176",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-29T03:26:30.851Z"
+}

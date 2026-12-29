@@ -1,0 +1,26 @@
+{
+  "clouds": [
+    {
+      "bizCloudId": "5UPFK3P3MV//",
+      "bizCloudName": "TestCloud",
+      "apps": [
+        {
+          "appId": "6+J/4QH1NGVT",
+          "appCode": "kdtest_meta_cover",
+          "appName": "元数据修改测试",
+          "bizCloudId": "5UPFK3P3MV//",
+          "bizCloudName": "TestCloud"
+        }
+      ]
+    }
+  ],
+  "apps": [
+    {
+      "appId": "6+J/4QH1NGVT",
+      "appCode": "kdtest_meta_cover",
+      "appName": "元数据修改测试",
+      "bizCloudId": "5UPFK3P3MV//",
+      "bizCloudName": "TestCloud"
+    }
+  ]
+}

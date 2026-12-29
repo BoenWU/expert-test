@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 16,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:dc782521f7551e37f4fd7fcd5d5919ef5add43cfa08530863046bab659203209",
+  "createdAt": "2026-12-29T04:13:03.221Z",
+  "timing": {
+    "startedAt": "2026-12-29T03:26:31.171Z",
+    "completedAt": "2026-12-29T04:13:03.221Z",
+    "durationMs": 2792050
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000358/requirements.md",
+      "bytes": 26626,
+      "sha256": "sha256:68d00f8dca75ef10cb2ffc663a02997d9cc4906e3951895d7c7a9b036fdb00f4",
+      "title": "采购申请单 需求说明"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "semanticHash": "sha256:68d00f8dca75ef10cb2ffc663a02997d9cc4906e3951895d7c7a9b036fdb00f4",
+        "revision": 1
+      }
+    }
+  ]
+}
